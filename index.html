@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кофейня Latte & Gold</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container header-inner">
+            <div class="logo">Latte<span>&</span>Gold</div>
+
+            <nav class="nav">
+                <a href="#about">О нас</a>
+                <a href="#menu">Меню</a>
+                <a href="#gallery">Галерея</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+
+            <div class="burger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+
+        <!-- Мобильное меню -->
+        <div class="mobile-menu">
+            <a href="#about">О нас</a>
+            <a href="#menu">Меню</a>
+            <a href="#gallery">Галерея</a>
+            <a href="#contacts">Контакты</a>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-content anim">
+            <h1>Наслаждение в каждой чашке</h1>
+            <p>Тёплая атмосферная кофейня с авторскими напитками</p>
+            <a href="#menu" class="btn">Смотреть меню</a>
+            <button class="btn openModal" style="margin-top:15px;">Заказать столик</button>
+        </div>
+    </section>
+
+    <!-- SLIDER -->
+    <section class="slider-section container">
+        <h2 class="anim" style="text-align:center;">Популярные напитки</h2>
+
+        <div class="slider anim">
+            <div class="slides">
+                <div class="slide active">
+                    <img src="slider1.jpg" alt="">
+                    <h3>Капучино</h3>
+                </div>
+
+                <div class="slide">
+                    <img src="slider2.jpg" alt="">
+                    <h3>Латте</h3>
+                </div>
+
+                <div class="slide">
+                    <img src="slider3.jpg" alt="">
+                    <h3>Флэт Уайт</h3>
+                </div>
+
+                <div class="slide">
+                    <img src="slider4.jpg" alt="">
+                    <h3>Мокка</h3>
+                </div>
+            </div>
+
+            <button class="prev">&#10094;</button>
+            <button class="next">&#10095;</button>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about container anim">
+        <div class="about-text">
+            <h2>О нашей кофейне</h2>
+            <p>
+                Latte&Gold — уютная премиальная кофейня, где каждый напиток создаётся с любовью.
+                Мы используем свежие зерна, авторские рецепты и мягкое теплое освещение, чтобы гостям было комфортно.
+            </p>
+        </div>
+        <div class="about-img"></div>
+    </section>
+
+    <!-- MENU -->
+    <section id="menu" class="menu container">
+        <h2 class="anim">Наше меню</h2>
+
+        <div class="menu-grid">
+            <div class="item anim">
+                <img src="menu1.jpg" alt="">
+                <h3>Капучино</h3>
+                <p class="desc">Классический итальянский кофе с нежной молочной пеной.</p>
+                <p class="price">340₽</p>
+            </div>
+
+            <div class="item anim">
+                <img src="menu2.jpg" alt="">
+                <h3>Латте</h3>
+                <p class="desc">Мягкий и сливочный вкус с легким акцентом кофе.</p>
+                <p class="price">360₽</p>
+            </div>
+
+            <div class="item anim">
+                <img src="menu3.jpg" alt="">
+                <h3>Флэт уайт</h3>
+                <p class="desc">Интенсивный кофейный вкус с тонким слоем бархатистой пены.</p>
+                <p class="price">380₽</p>
+            </div>
+
+            <div class="item anim">
+                <img src="menu4.jpg" alt="">
+                <h3>Мокка</h3>
+                <p class="desc">Богатый шоколадный напиток с насыщенным кофейным ароматом.</p>
+                <p class="price">390₽</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="gallery-section container anim">
+
+        <h2 class="gallery-title">Галерея</h2>
+
+        <p class="gallery-text">
+            Атмосфера нашей кофейни — это тёплый свет, аромат свежемолотых зёрен и уютные детали,
+            которые создают особое настроение в каждом уголке Latte&Gold.
+        </p>
+
+        <div class="gallery-grid">
+            <img src="gallery1.jpg" alt="">
+            <img src="gallery2.jpg" alt="">
+            <img src="gallery3.jpg" alt="">
+        </div>
+
+    </section>
+
+    <!-- CONTACTS -->
+    <section id="contacts" class="contacts container anim">
+
+        <!-- Тонкая золотая линия -->
+        <div class="contact-divider"></div>
+
+        <!-- Заголовок -->
+        <h2 class="contact-title">Контакты</h2>
+
+        <div class="contacts-row">
+
+            <!-- Мини логотип -->
+            <div class="contact-logo">Latte&Gold</div>
+
+            <!-- Правый блок: приглашение + информация -->
+            <div class="contact-center-text">
+                Ждём с нетерпением вас в гости — тёплая атмосфера, аромат свежемолотого кофе и уют в каждом уголке
+                Latte&Gold.
+            </div>
+
+            <div class="contact-info">
+
+                <div class="contact-item">
+                    <span class="contact-icon">📍</span>
+                    <p>г. Красноярск, ул. Зерновая, 15</p>
+                </div>
+
+                <div class="contact-item">
+                    <span class="contact-icon">📞</span>
+                    <p>+7 (900) 555-15-15</p>
+                </div>
+
+                <div class="contact-item">
+                    <span class="contact-icon">🕒</span>
+                    <p>Ежедневно: 10:00 — 20:00</p>
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+    <!-- MODAL -->
+    <div class="modal">
+        <div class="modal-content">
+            <span class="modalClose">&times;</span>
+            <h2>Заказать столик</h2>
+
+            <form class="modal-form">
+                <input type="text" placeholder="Ваше имя" required>
+                <input type="tel" placeholder="Телефон" required>
+                <input type="number" placeholder="Количество человек" required>
+                <button type="submit" class="btn">Отправить</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
